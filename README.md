@@ -1,8 +1,8 @@
 # 💫 About Me:
 ## Hi I am Karlene 👋
-- I just graduated with an Associate's Degree in Information Systems Management.<br/>
-- I enjoy creating websites and coding.<br/>
-- I'm always learning new tech and building creative side projects.<br/>
+<br><br>- 📚I just graduated with an Associate's Degree in Information Systems Management.
+<br/><br>-👩🏽‍💻 I enjoy creating websites and coding.
+<br/><br>-💻I'm always learning new tech and building creative side projects.<br//>
 
 
 # 💻 Tech Stack:

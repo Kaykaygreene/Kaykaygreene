@@ -2,7 +2,7 @@
 ## Hi I am Karlene 👋
 <br><br>- 📚I just graduated with an Associate's Degree in Information Systems Management at UWI-ROYTEC
 <br/><br>-👩🏽‍💻 I enjoy creating websites and coding.
-<br/><br>-💻I'm always learning new tech and building creative side projects.<br//>
+<br/><br>-💻I'm always learning new tech and building creative side projects.
 
 
 # 💻 Tech Stack:

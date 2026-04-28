@@ -1,6 +1,6 @@
 # 💫 About Me:
 ## Hi I am Karlene 👋
-<br><br>- 📚I just graduated with an Associate's Degree in Information Systems Management at UWI-ROYTEC
+<br><br>- 📚I just graduated with an Associate's Degree in Information Systems Management at UWI-ROYTEC and I am currently pursuing my Bachelor’s (BSc) in Information Technology at CTS College.
 <br/><br>-👩🏽‍💻 I enjoy creating websites and coding.
 <br/><br>-💻I'm always learning new tech and building creative side projects.
 
